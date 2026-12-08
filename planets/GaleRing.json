@@ -1,0 +1,42 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name": "GaleRing",
+	"starSystem": "SolarSystem",
+	"Base": {
+		"surfaceSize": 950,
+		"surfaceGravity": 0,
+		"soiOverride": 1,
+        "hasFluidDetector": false,
+		"showMinimap": true,
+		"hideProxy": true
+	},
+	"Orbit": {
+		"primaryBody": "GIANTS_DEEP",
+		"semiMajorAxis": 1,
+		"eccentricity": 0,
+		"showOrbitLine": false
+	},
+	"MapMarker": {
+		"enabled": false
+	},
+	"ReferenceFrame": {
+		"enabled": false
+	},
+	"AsteroidBelt": {
+		"amount": 50,
+		"gravity": 3,
+		"inclination": 0,
+		"innerRadius": 1550,
+		"longitudeOfAscendingNode": 0,
+		"maxSize": 30,
+		"minSize": 10,
+		"outerRadius": 3000,
+		"randomOrientation": true,
+		"randomSeed": 5,
+		"procGen": {
+			"material": "rock",
+			"metallic": 0,
+			"scale": 1
+		}
+	}
+}
