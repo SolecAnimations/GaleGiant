@@ -1,70 +1,154 @@
 {
 	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
-	"name": "Giant's Deep",
+	"name": "GIANTS_DEEP",
 	"starSystem": "SolarSystem",
 	"removeChildren": [
-		"Sector_GD/Clouds_GD"
+		"Sector_GD/Clouds_GD/Clouds_Proxy",
+		"Sector_GD/Clouds_GD/CloudsTopLayer_GD",
+		"Sector_GD/Clouds_GD/CloudsBottomLayer_GD",
+		"Sector_GD/Sector_GDInterior/Tornadoes_GDInterior",
+		"Atmosphere_GD",
+		"Sector_GD/Volumes_GD/Ocean_Gravity",
+		"Sector_GD/Sector_GDInterior/Ocean_GD"
+	],
+	"AmbientLights": [
+		{
+			"innerRadius": 100,
+			"isShell": false,
+			"position": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"tint": {		
+				"r": 94,
+				"g": 181,
+				"b": 160
+			},
+			"intensity": 1.6,
+			"outerRadius": 950
+		}
 	],
 	"Atmosphere": {
-		"size": 740,
-		"fogSize": 740,
-		"useAtmosphereShader": true,
-		"hasOxygen": true,
-		"hasTrees": true,
+		"size": 1000,
+		"hasShockLayer": false,
+		"fogDensity": 0.5,
+		"fogSize": 1100,
+		"fogTint": {			
+			"r": 94,
+			"g": 181,
+			"b": 160},
 		"atmosphereTint": {
-			"r": 84,
-			"g": 161,
-			"b": 153,
-			"a": 255
+			"r": 94,
+			"g": 181,
+			"b": 160
 		},
-		"fogTint": {
-			"r": 84,
-			"g": 161,
-			"b": 153,
-			"a": 255
-					},
 		"clouds": {
 			"texturePath": "planets/assets/galegiant.png",
 			"capPath": "planets/assets/galegiantcap.png",
 			"rampPath": "planets/assets/galegiantramp.png",
-			"outerCloudRadius": 950,
-			"innerCloudRadius": 800
+			"outerCloudRadius": 900,
+			"fluidType": "cloud",
+			"rotationSpeed": 10,
+			"innerCloudRadius": 840,
+			"tint": {
+				"r": 124,
+				"g": 211,
+				"b": 190
+			}
 		}
 	},
-	"Rings": [
-		{
-			"innerRadius": 1760,
-			"inclination": 5,
-			"outerRadius": 3260,
-			"texture": "planets/assets/galegiantr.png",
-			"opacityCurve": [
-				{
-					"time": 1,
-					"value": 1
-				},
-				{
-					"time": 8,
-					"value": 1
-				},
-				{
-					"time": 21,
-					"value": 0
-				}
-			],
-			"scaleCurve": [
-				{
-					"time": 1,
-					"value": 1
-				},
-				{
-					"time": 8,
-					"value": 1
-				},
-				{
-					"time": 21,
-					"value": 0.6
-				}
-			]
-		}
-	]
+	"Props": {
+		"details": [
+			{
+				"path": "GiantsDeep_Body/Sector_GD/Sector_GDInterior/Tornadoes_GDInterior",
+				"keepLoaded": true
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_DustTail",
+		"position": {"x": 0, "y": 0, "z": 0},
+		"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.3, "y": 27.5183, "z": 27.5183}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_DustTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.3, "y": 27.5183, "z": 27.5183}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_DustTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 50, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 30, "z": 30}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_DustTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 50, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 30, "z": 30}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 36, "z": 36}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 36, "z": 36}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": 90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 0.2, "y": 16, "z": 16}
+			}
+		]
+	}
 }
+
